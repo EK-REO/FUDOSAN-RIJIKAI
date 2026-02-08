@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>マンション管理士への理事会相談のご案内</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Hiragino Mincho ProN', 'Yu Mincho', 'YuMincho', 'HG Mincho E', serif;
+            line-height: 1.8;
+            color: #1a1a2e;
+            background: linear-gradient(135deg, #0f2027 0%, #203a43 50%, #2c5364 100%);
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: #ffffff;
+            border-radius: 0;
+            box-shadow: 0 30px 80px rgba(0, 0, 0, 0.4);
+            overflow: hidden;
+            animation: fadeInUp 1s ease-out;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .header {
+            background: linear-gradient(135deg, #1a2a6c 0%, #2e4482 50%, #1a2a6c 100%);
+            color: #d4af37;
+            padding: 60px 50px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(212, 175, 55, 0.2), transparent);
+            animation: shimmer 3s infinite;
+        }
+
+        @keyframes shimmer {
+            0% { left: -100%; }
+            100% { left: 100%; }
+        }
+
+        .header h1 {
+            font-size: 32px;
+            font-weight: 600;
+            margin-bottom: 20px;
+            letter-spacing: 2px;
+            position: relative;
+            z-index: 1;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        .header .subtitle {
+            font-size: 18px;
+            opacity: 0.95;
+            font-weight: 400;
+            position: relative;
+            z-index: 1;
+            letter-spacing: 1px;
+        }
+
+        .gold-line {
+            width: 80px;
+            height: 3px;
+            background: linear-gradient(90deg, transparent, #d4af37, transparent);
+            margin: 20px auto;
+            animation: expandLine 1.5s ease-out;
+        }
+
+        @keyframes expandLine {
+            from { width: 0; }
+            to { width: 80px; }
+        }
+
+        .content {
+            padding: 60px 50px;
+        }
+
+        .question-box {
+            background: linear-gradient(135deg, #1a2a6c 0%, #2e4482 100%);
+            color: #d4af37;
+            padding: 40px;
+            border-radius: 0;
+            margin-bottom: 50px;
+            box-shadow: 0 15px 40px rgba(26, 42, 108, 0.3);
+            border-left: 5px solid #d4af37;
+            border-right: 5px solid #d4af37;
+            position: relative;
+            animation: slideInLeft 1s ease-out 0.3s both;
+        }
+
+        @keyframes slideInLeft {
+            from {
+                opacity: 0;
+                transform: translateX(-50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        .question-box p {
+            font-size: 20px;
+            font-weight: 600;
+            text-align: center;
+            line-height: 2;
+        }
+
+        .highlight-box {
+            background: linear-gradient(to right, #f8f9fa 0%, #ffffff 100%);
+            padding: 40px;
+            border-radius: 0;
+            margin: 40px 0;
+            border-left: 5px solid #d4af37;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            animation: slideInRight 1s ease-out 0.6s both;
+        }
+
+        @keyframes slideInRight {
+            from {
+                opacity: 0;
+                transform: translateX(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        .highlight-box p {
+            font-size: 17px;
+            line-height: 2.2;
+            color: #1a2a6c;
+        }
+
+        .highlight-box strong {
+            color: #d4af37;
+            font-weight: 700;
+            background: linear-gradient(transparent 60%, rgba(212, 175, 55, 0.2) 60%);
+        }
+
+        .examples {
+            margin: 50px 0;
+            animation: fadeIn 1s ease-out 0.9s both;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .examples h2 {
+            color: #1a2a6c;
+            margin-bottom: 30px;
+            font-size: 24px;
+            text-align: center;
+            font-weight: 600;
+            letter-spacing: 1px;
+            position: relative;
+            padding-bottom: 15px;
+        }
+
+        .examples h2::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 3px;
+            background: linear-gradient(90deg, transparent, #d4af37, transparent);
+        }
+
+        .example-item {
+            display: flex;
+            align-items: center;
+            padding: 25px 30px;
+            margin: 20px 0;
+            background: #f8f9fa;
+            border-left: 4px solid #1a2a6c;
+            border-radius: 0;
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .example-item::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 0;
+            height: 100%;
+            background: linear-gradient(90deg, rgba(212, 175, 55, 0.1), transparent);
+            transition: width 0.4s ease;
+        }
+
+        .example-item:hover::before {
+            width: 100%;
+        }
+
+        .example-item:hover {
+            transform: translateX(15px);
+            box-shadow: -5px 5px 20px rgba(26, 42, 108, 0.15);
+            border-left-color: #d4af37;
+        }
+
+        .example-item::after {
+            content: "●";
+            color: #d4af37;
+            font-size: 28px;
+            margin-right: 20px;
+            font-weight: bold;
+        }
+
+        .example-item span {
+            font-size: 17px;
+            color: #1a2a6c;
+            font-weight: 500;
+            position: relative;
+            z-index: 1;
+        }
+
+        .cta-section {
+            background: linear-gradient(135deg, #1a2a6c 0%, #2e4482 100%);
+            padding: 50px;
+            border-radius: 0;
+            text-align: center;
+            margin: 50px 0;
+            box-shadow: 0 15px 40px rgba(26, 42, 108, 0.4);
+            position: relative;
+            overflow: hidden;
+            animation: pulse 2s ease-in-out infinite alternate;
+        }
+
+        @keyframes pulse {
+            0% { box-shadow: 0 15px 40px rgba(26, 42, 108, 0.4); }
+            100% { box-shadow: 0 20px 50px rgba(212, 175, 55, 0.3); }
+        }
+
+        .cta-section h2 {
+            color: #d4af37;
+            font-size: 28px;
+            margin-bottom: 25px;
+            font-weight: 600;
+            letter-spacing: 2px;
+        }
+
+        .cta-section p {
+            color: #ffffff;
+            font-size: 17px;
+            line-height: 2;
+        }
+
+        .warning-box {
+            background: linear-gradient(to right, #2e4482 0%, #1a2a6c 100%);
+            color: #ffffff;
+            padding: 45px;
+            border-radius: 0;
+            margin: 50px 0;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+            border-top: 3px solid #d4af37;
+            border-bottom: 3px solid #d4af37;
+            animation: slideInBottom 1s ease-out 1.2s both;
+        }
+
+        @keyframes slideInBottom {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .warning-box h3 {
+            font-size: 22px;
+            margin-bottom: 20px;
+            text-align: center;
+            color: #d4af37;
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+
+        .warning-box p {
+            font-size: 16px;
+            line-height: 2.2;
+        }
+
+        .warning-box strong {
+            color: #d4af37;
+            font-weight: 700;
+        }
+
+        .final-message {
+            text-align: center;
+            padding: 50px 30px;
+            background: linear-gradient(to bottom, #f8f9fa 0%, #ffffff 100%);
+            border-radius: 0;
+            margin-top: 40px;
+            border: 2px solid #1a2a6c;
+            animation: fadeIn 1s ease-out 1.5s both;
+        }
+
+        .final-message p {
+            font-size: 24px;
+            color: #1a2a6c;
+            font-weight: 600;
+            margin-bottom: 20px;
+            letter-spacing: 1px;
+        }
+
+        .final-message .sub {
+            font-size: 17px;
+            color: #555;
+            font-weight: 400;
+            line-height: 2;
+        }
+
+        .accent-text {
+            color: #d4af37;
+            font-weight: 700;
+        }
+
+        @media (max-width: 768px) {
+            body {
+                padding: 20px 10px;
+            }
+
+            .header {
+                padding: 40px 25px;
+            }
+
+            .header h1 {
+                font-size: 24px;
+            }
+
+            .header .subtitle {
+                font-size: 16px;
+            }
+
+            .content {
+                padding: 40px 25px;
+            }
+
+            .question-box,
+            .highlight-box,
+            .cta-section,
+            .warning-box {
+                padding: 30px 20px;
+            }
+
+            .question-box p {
+                font-size: 18px;
+            }
+
+            .example-item {
+                padding: 20px;
+            }
+
+            .final-message {
+                padding: 35px 20px;
+            }
+
+            .final-message p {
+                font-size: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>マンション管理士への理事会相談のご案内</h1>
+            <div class="gold-line"></div>
+            <p class="subtitle">専門家の助言は、理事会決議だけで実現できます</p>
+        </div>
+
+        <div class="content">
+            <div class="question-box">
+                <p>「専門家を呼ぶには、総会決議が必要では？」<br>とお考えではありませんか?</p>
+            </div>
+
+            <div class="highlight-box">
+                <p>実は、多くのマンション規約(標準管理規約準拠)において、<strong>理事会運営のためにマンション管理士等の専門家から助言を受ける費用は、理事会決議のみで「管理費」から支出することが可能</strong>です。</p>
+            </div>
+
+            <div class="examples">
+                <h2>こんなご依頼が可能です</h2>
+                <div class="example-item">
+                    <span>まずは理事会だけで「勉強会」を開きたい</span>
+                </div>
+                <div class="example-item">
+                    <span>規約改正に向けた「現状診断」をしてほしい</span>
+                </div>
+            </div>
+
+            <p style="font-size: 17px; line-height: 2.2; margin: 40px 0; color: #1a2a6c;">
+                こうした一歩は、<span class="accent-text">総会を待たずに今すぐ理事会の判断で踏み出すことができます</span>。当事務所は予算の計上方法や住民への説明についてもプロの視点でサポートしますので、安心してお問い合わせください。
+            </p>
+
+            <div class="cta-section">
+                <h2>無料相談を承ります</h2>
+                <p>もちろん無料で相談を承りますので、お気軽にお問合せください。<br>
+                契約のない報酬は一切受け取りませんので、どうぞご安心ください。</p>
+            </div>
+
+            <div class="warning-box">
+                <h3>当事務所からの一言</h3>
+                <p>2026年の施行直前は、全国の管理組合で規約改正のコンサル依頼が殺到し、予約が取りづらくなることが予想されます。<strong>先行して準備を進めるのが賢明です。</strong></p>
+            </div>
+
+            <div class="final-message">
+                <p>「うちのマンション、何から始めればいいの?」</p>
+                <p class="sub">そんな軽いご相談からでも大歓迎です。<br>どうぞお気軽にお問い合わせください。</p>
+            </di
+    
+  </body>
+  
+</html>
